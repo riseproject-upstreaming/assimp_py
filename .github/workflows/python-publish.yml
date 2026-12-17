@@ -58,6 +58,7 @@ jobs:
 
   build_wheels_mac:
     name: Build wheels on MacOS (universal2)
+    if: false
     runs-on: macos-latest
     env:
       CIBW_ARCHS: universal2
